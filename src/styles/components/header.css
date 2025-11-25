@@ -1,0 +1,46 @@
+.headerDiv{
+  box-shadow: 0 0 8px gray !important;
+    position: sticky;
+    top: 0px;
+    background: #fcfbe7;
+    z-index: 2;
+}
+.headerLogo{
+  height:100px;
+}
+.nav-link {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    border-bottom: 3px solid white;
+  }
+  
+  .nav-link:hover {
+    border-bottom: 3px solid black;
+  }
+
+  .sub-nav-link {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    border-bottom: 3px solid white;
+
+  }
+  
+  .sub-nav-link:hover {
+    color:black;
+  }
+
+  .svg-inline--fa{
+    height: 1.5rem;
+  }
+
+  .downArrow .svg-inline--fa{
+    height: 1rem;
+  }
+
+  @media screen and (max-width:576px){
+  .headerLogo{
+    height: 50px;
+  }
+}

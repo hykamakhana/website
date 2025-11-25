@@ -1,0 +1,179 @@
+.carousel-control-prev-icon{
+    width:20px;
+}
+.carousel-control-next-icon{
+    width: 20px;
+}
+.carousel-control-prev{
+    left:120px;
+}
+.carousel-control-next{
+    right: 120px;
+}
+.offerSlideText{
+    font-weight: bold;
+    color:white;
+    text-align: center;
+}
+.makhanaSlides .carousel-control-prev{
+    left:0px;
+}
+.makhanaSlides .carousel-control-next{
+    right:0px;
+}
+.CardWrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 32px;
+    row-gap: 32px;
+    margin-bottom: 56px
+}
+
+.cardEditor{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    cursor: pointer;
+}
+.cardEditor img{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    cursor: pointer;
+}
+.cardEditor img:hover{
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.25);
+    transition: box-shadow .48s cubic-bezier(.37,.74,.15,1);
+    transition-behavior: normal;
+    transition-duration: 0.48s;
+    transition-timing-function: cubic-bezier(0.37, 0.74, 0.15, 1);
+    transition-delay: 0s;  
+}
+.cardEditor:hover{
+    text-decoration: underline;
+}
+.cardStyle{
+    flex-direction: column;
+}
+.homeFAQAccordian{
+    width: 47.917%; 
+ }
+ .accordion-question{
+     background:transparent;
+     border: none;
+     width: 100%;
+     padding: 10px;
+     border-top: 1px solid rgba(18,18,18,.08);
+     border-bottom: 1px solid rgba(18,18,18,.08);
+     margin-bottom: 20px;
+     color: black;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+ .accordion-question:hover{
+    background: rgba(18,18,18,.25);
+    text-decoration: underline;
+ }
+ 
+ .accordion-answer {
+     display: none;
+     color: #7A838B;
+     font-size: 20px;
+     transition: all 0.3s ease-in-out;
+   }
+   .accordion-item{
+    background:transparent;
+   }
+   .accordion-item.active{
+     /* border: 2px solid rgba(18,18,18,.08); */
+     margin-bottom: 20px;
+   }
+   .accordion-item.active .accordion-question{
+     border: none;
+     border-bottom: 1px solid rgba(18,18,18,.08);
+   }
+   .accordion-item.active .accordion-answer {
+     display: block;
+   }
+   .testimonailCard{
+    background: white;
+    padding: 20px;
+    margin-right: 50px;
+   }
+   .emailButton{
+    width:20%
+   }
+@media  screen and (max-width: 1024px){
+    .CardWrapper {
+        grid-template-columns: repeat(2,1fr);
+        margin-bottom: 48px;
+        row-gap: 24px;
+        column-gap: 16px;
+    }
+    .cardStyle{
+        flex-direction: row;
+        padding: 0 0 16px;
+        align-items: flex-start;
+        min-height: 0;
+        border-bottom: 1px solid #F0F0F0;
+    }
+    .emailButton{
+        width:30%
+       }
+}
+@media screen and (max-width:992px){
+    .carousel-control-prev{
+        left:40px;
+    }
+    .carousel-control-next{
+        right: 40px;
+    }
+    .testimonailCard{
+        margin-bottom: 25px;
+        margin-right: 0px;
+    }
+}
+@media screen and (max-width:768px){
+    .carousel-control-prev{
+        left:10px;
+    }
+    .carousel-control-next{
+        right: 10px;
+    }
+    .CardWrapper {
+        grid-template-columns: repeat(2,1fr);
+    }
+    .cardStyle{
+        flex-direction: column;
+        align-items: center;
+    }
+    .emailButton{
+        width:40%
+       }
+}
+@media  screen and (max-width: 563px){
+    .CardWrapper {
+        grid-template-columns: repeat(1,1fr);
+    }
+    .emailButton{
+        width:80%
+       }
+}
+@media screen and (max-width:576px){
+    .carousel-control-prev-icon{
+        width:10px;
+    }
+    .carousel-control-next-icon{
+        width: 10px;
+    }
+    .carousel-control-prev{
+        left:0px;
+    }
+    .carousel-control-next{
+        right: 0px;
+    }
+    .offerSlideText{
+        font-size: 10px;
+    }
+}

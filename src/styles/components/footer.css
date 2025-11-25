@@ -1,0 +1,38 @@
+.footer-section{
+    position: relative;
+    bottom: 0px;
+    background: white;
+    width:100%;
+}
+.footer-top-section{
+    padding: 30px;
+}
+.quickLinks{
+    color:rgba(18,18,18,.75);
+    font-size: 14px;
+    border:none;
+    text-decoration: none;
+    cursor: pointer;
+}
+.quickLinks:hover{
+    text-decoration: none;
+    color:rgb(18,18,18);
+    border-bottom:1px solid rgb(18,18,18);
+}
+.customerCare{
+    color:rgb(18,18,18);
+    font-size: 14px;
+    border:none;
+    text-decoration: none;
+    cursor: pointer;
+    font-style: italic;
+}
+.footer-flex-section{
+    width:50%;
+}
+@media screen and (max-width:576px){
+    .footer-flex-section{
+        width:100%;
+        margin-top: 15px;
+    }
+}
